@@ -1,0 +1,58 @@
+[
+  {
+    "venueId": 1,
+    "player": "Rahul"
+  },
+  {
+    "venueId": 2,
+    "player": "Priya"
+  },
+  {
+    "venueId": 3,
+    "player": "Aman"
+  },
+  {
+    "venueId": 4,
+    "player": "Rohit"
+  },
+  {
+    "venueId": 5,
+    "player": "Sneha"
+  },
+  {
+    "venueId": 6,
+    "player": "Arjun"
+  },
+  {
+    "venueId": 7,
+    "player": "Neha"
+  },
+  {
+    "venueId": 8,
+    "player": "Vikas"
+  },
+  {
+    "venueId": 9,
+    "player": "Kunal"
+  },
+  {
+    "venueId": 10,
+    "player": "Simran"
+  },
+  {
+    "venueId": 11,
+    "player": "Aditya"
+  },
+  {
+    "venueId": 12,
+    "player": "Pooja"
+  },
+  {
+    "venueId": 1,
+    "player": "Mohak"
+  },
+  {
+    "venueId": 1,
+    "player": "Ajay"
+  }
+]

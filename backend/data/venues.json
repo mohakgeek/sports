@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "name": "Football Turf",
+    "sport": "Football",
+    "location": "Sector 62",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018"
+  },
+
+  {
+    "id": 2,
+    "name": "Badminton Arena",
+    "sport": "Badminton",
+    "location": "Sector 77",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFkbWludG9ufGVufDB8fDB8fHww"
+  },
+
+  {
+    "id": 3,
+    "name": "Cricket Ground",
+    "sport": "Cricket",
+    "location": "Sector 74",
+    "price": 1500,
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da"
+  },
+
+  {
+    "id": 4,
+    "name": "Tennis Court",
+    "sport": "Tennis",
+    "location": "Sector 128",
+    "price": 900,
+    "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6"
+  },
+
+  {
+    "id": 5,
+    "name": "Basketball Arena",
+    "sport": "Sector 63",
+    "location": "Bangalore",
+    "price": 800,
+    "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf"
+  },
+
+  {
+    "id": 6,
+    "name": "Swimming Pool",
+    "sport": "Swimming",
+    "location": "Sector 126",
+    "price": 700,
+    "image": "https://images.unsplash.com/photo-1519315901367-f34ff9154487"
+  },
+
+  {
+    "id": 7,
+    "name": "Volleyball Court",
+    "sport": "Volleyball",
+    "location": "Sector 49",
+    "price": 600,
+    "image": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1"
+  },
+
+  {
+    "id": 8,
+    "name": "Table Tennis Hub",
+    "sport": "Table Tennis",
+    "location": "Sector 52",
+    "price": 400,
+    "image": "https://images.unsplash.com/photo-1659303388053-6078a001ea21?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+
+  {
+    "id": 9,
+    "name": "Hockey Stadium",
+    "sport": "Hockey",
+    "location": "Sector 44",
+    "price": 1300,
+    "image": "https://media.istockphoto.com/id/1391174750/photo/running-hockey-player.webp?a=1&b=1&s=612x612&w=0&k=20&c=1vApW9cOwwcPgeSQfVx-iJ0cjbZ7CieZpMIK1HlwiSo="
+  },
+
+  {
+    "id": 10,
+    "name": "Kabaddi Arena",
+    "sport": "Kabaddi",
+    "location": "Sector 51",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1736660605444-3cbd15f8bcde?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8a2FiYWRkaXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+
+  {
+    "id": 11,
+    "name": "Boxing Club",
+    "sport": "Boxing",
+    "location": "Sector 43",
+    "price": 1000,
+    "image": "https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Ym94aW5nfGVufDB8fDB8fHww"
+  },
+
+  {
+    "id": 12,
+    "name": "Gymnastics Center",
+    "sport": "Gymnastics",
+    "location": "Sector 74",
+    "price": 750,
+    "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a"
+  }
+]

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Venue Details</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="venueDetails"></div>
+
+<script>
+
+async function loadVenue() {
+
+    const params =
+        new URLSearchParams(window.location.search);
+
+    const id = params.get('id');
+
+    const response = await fetch(
+
+        `http://localhost:5000/api/venue/${id}`
+    );
+
+    const data = await response.json();
+
+    let bookingsHTML = '';
+
+    data.bookings.forEach(booking => {
+
+        bookingsHTML += `
+            <li>${booking.player}</li>
+        `;
+    });
+
+    let reviewsHTML = '';
+
+    data.reviews.forEach(review => {
+
+        reviewsHTML += `
+            <li>
+                <b>${review.player}</b> :
+                ${review.review}
+            </li>
+        `;
+    });
+
+    document.getElementById(
+        'venueDetails'
+    ).innerHTML = `
+
+        <div class="details-card">
+
+            <img src="${data.venue.image}">
+
+            <h1>${data.venue.name}</h1>
+
+            <p>${data.venue.sport}</p>
+
+            <p>${data.venue.location}</p>
+
+            <p>₹${data.venue.price}</p>
+
+            <h2>Players Who Booked Earlier</h2>
+
+            <ul>
+                ${bookingsHTML}
+            </ul>
+
+            <h2>Reviews</h2>
+
+            <ul>
+                ${reviewsHTML}
+            </ul>
+
+            <button onclick="bookVenue(${data.venue.id})">
+                Book Now
+            </button>
+
+        </div>
+    `;
+}
+
+async function bookVenue(id) {
+
+    const player = prompt('Enter Your Name');
+
+    await fetch(
+
+        'http://localhost:5000/api/bookings',
+
+        {
+            method: 'POST',
+
+            headers: {
+                'Content-Type': 'application/json'
+            },
+
+            body: JSON.stringify({
+
+                venueId: id,
+
+                player: player
+            })
+        }
+    );
+
+    alert('Venue Booked');
+}
+
+loadVenue();
+
+</script>
+
+</body>
+
+</html>
